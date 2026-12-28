@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="app-version" content="1.1.0">
+<meta name="robots" content="noindex">
+<title>Panel · Curso de Suboficiales Instructores Policiales 2027</title>
+<meta name="theme-color" content="#0A2458">
+<link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="base.css">
+<style>
+.cab{background:linear-gradient(118deg,transparent 0 16%,rgba(190,225,255,.11) 16% 34%,transparent 34% 58%,rgba(190,225,255,.08) 58% 63%,transparent 63% 76%,rgba(190,225,255,.1) 76%),linear-gradient(90deg,#0A2458,#1558B8);border-bottom:6px solid var(--celeste);color:#fff;display:flex;align-items:center;gap:12px;padding:12px 18px;font:700 21px/1.15 "Barlow Condensed",sans-serif}.cab img{width:40px;height:auto}.cab span{flex:1}
+.cab button{background:none;border:1.5px solid #7CCBFF;color:#fff;border-radius:8px;min-height:44px;padding:6px 14px;font:600 18px "Barlow Condensed",sans-serif;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:22px 18px 60px}
+.caja{max-width:420px;margin:8vh auto;background:#fff;border:1.5px solid var(--linea);border-radius:12px;padding:26px 22px;display:grid;gap:16px}
+.num{display:grid;grid-template-columns:repeat(5,1fr);border-block:1.5px solid var(--linea);margin-bottom:22px}
+.num div{padding:12px 6px;text-align:center}.num div+div{border-left:1.5px solid var(--linea)}.num b{display:block;font:400 34px/1.1 Anton,sans-serif;color:var(--azul)}.num span{font-size:14.5px;color:var(--suave);line-height:1.2;display:block}
+.tabs{display:flex;gap:4px;border-bottom:1.5px solid var(--linea);margin-bottom:18px;overflow-x:auto}
+.tabs button{background:none;border:0;border-bottom:5px solid transparent;padding:10px 16px;min-height:48px;font:700 21px "Barlow Condensed",sans-serif;color:var(--suave);cursor:pointer;white-space:nowrap}.tabs [aria-selected=true]{color:var(--noche);border-color:var(--azul)}
+.fil{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px;margin-bottom:14px}.fil input,.fil select{margin:0!important}
+.acc{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}.acc p{flex:1;color:var(--suave)}.acc .btn,.dlg .btn{min-height:46px;font-size:19px;padding:8px 18px}
+.fila{display:grid;grid-template-columns:52px minmax(0,2fr) minmax(0,1.3fr) 226px 140px;gap:14px;align-items:center;width:100%;text-align:left;background:#fff;border:0;border-bottom:1.5px solid var(--linea);padding:13px 14px;cursor:pointer}
+.fila:hover{background:#E3EEFB}.fila .n{font:400 24px Anton,sans-serif;color:var(--azul)}.fila b{display:block;font-weight:600;color:var(--noche)}.fila small{font-size:15px;color:var(--suave)}
+.pr{display:flex;gap:6px}.pr i{white-space:nowrap;font:600 15px/1 "Barlow Condensed",sans-serif;padding:6px 8px;border-radius:6px;border:1.5px solid var(--linea);color:var(--suave)}.pr i.si{background:#DDF3E8;border-color:#8CCBAC;color:var(--bien)}
+.est{font:700 17px "Barlow Condensed",sans-serif;color:var(--suave)}.est.seleccionado{color:var(--bien)}.est.suplente{color:#7A5200}.est.no_seleccionado{color:var(--mal)}
+.vacio{padding:44px 16px;text-align:center;color:var(--suave)}
+dialog{border:0;border-radius:12px;padding:0;width:min(760px,calc(100vw - 20px));max-height:92dvh;color:inherit;background:#fff}dialog::backdrop{background:rgba(6,20,52,.6)}
+.dlg{padding:22px 20px}.dlg h2{font-size:30px}.tit{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+.seg{background:var(--papel);margin:16px -20px;padding:16px 20px;display:grid;gap:12px}
+.chk{display:flex;gap:12px;align-items:center;font-weight:500;cursor:pointer;min-height:36px}.chk input{width:24px;height:24px;accent-color:var(--azul)}
+.rev{border-top:1.5px solid var(--linea);margin:8px 0 20px}.rev div{display:grid;grid-template-columns:minmax(110px,32%) 1fr;gap:12px;padding:8px 0;border-bottom:1.5px solid var(--linea)}.rev dt{color:var(--suave)}.rev dd{font-weight:600;overflow-wrap:anywhere}
+.resp{margin:12px 0}.resp h4{margin:0;font-size:16px;font-weight:500;color:var(--suave)}.resp p{white-space:pre-wrap;overflow-wrap:anywhere;font-weight:500}
+.pie{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.btn.mal{color:var(--mal);border-color:var(--mal);background:#fff}.btn.mal:hover{background:var(--mal);color:#fff}
+.gr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:30px 44px}.bar{margin-top:9px}.bar div{display:flex;justify-content:space-between;gap:10px;font-size:16px}.bar b{font-variant-numeric:tabular-nums}.bar i{display:block;height:10px;background:#DCE8F6;border-radius:3px;overflow:hidden}.bar i:before{content:"";display:block;height:100%;width:var(--w);background:var(--vivo)}
+.cfg{max-width:540px;display:grid;gap:22px}#ok{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--noche);color:#fff;padding:12px 22px;border-radius:9px;font-weight:600;z-index:9;max-width:90vw}
+#imp{display:none}
+@media(max-width:820px){.fil{grid-template-columns:1fr 1fr}.fil input{grid-column:1/-1}.num{grid-template-columns:repeat(3,1fr)}.num div:nth-child(4){border-left:0}.num div:nth-child(n+4){border-top:1.5px solid var(--linea)}
+.fila{grid-template-columns:44px 1fr;gap:4px 12px}.fila>*:nth-child(n+3){grid-column:2}}
+@media print{body{background:#fff;font-size:12pt}body>*{display:none!important}#imp{display:block!important}#imp h1{font:400 20pt/1.15 Anton;color:#0A2458;margin:4pt 0}#imp header{display:flex;gap:14px;align-items:center;border-bottom:3px solid #1558B8;padding-bottom:8px}#imp header img{width:58px}#imp h3{margin:14px 0 2px;font-size:15pt}#imp .rev div,#imp .resp{break-inside:avoid;padding:3px 0}@page{margin:14mm}}
+</style>
+</head>
+<body>
+<div class="cab"><img src="escudo.png" alt="" width="40" height="47"><span>Curso de Suboficiales Instructores Policiales 2027</span><button id="bSalir" hidden>Salir</button></div>
+<form class="caja" id="login" hidden>
+  <h2 style="font-size:32px">Ingresar al panel</h2>
+  <label>Correo<input id="lU" type="email" autocomplete="username" required></label>
+  <label>Contraseña<input id="lP" type="password" autocomplete="current-password" required></label>
+  <p class="err" id="lE" role="alert"></p><button class="btn">Ingresar</button>
+</form>
+<div class="wrap" id="app" hidden>
+  <div class="num" id="num"></div>
+  <div class="tabs" role="tablist"><button role="tab" data-t="lista" aria-selected="true">Inscriptos</button><button role="tab" data-t="resumen" aria-selected="false">Resumen de la encuesta</button><button role="tab" data-t="config" aria-selected="false">Configuración</button></div>
+  <section id="t_lista">
+    <div class="fil"><input id="fQ" type="search" placeholder="Buscar por nombre, DNI, L.P. o unidad" aria-label="Buscar">
+      <select id="fJ" aria-label="Jerarquía"><option value="">Toda jerarquía</option><option>Cabo Primero</option><option>Sargento</option><option>Sargento Primero</option></select>
+      <select id="fP" aria-label="Condiciones"><option value="">Toda condición</option><option value="nota_ok">Falta nota</option><option value="informe_ok">Falta informe</option><option value="entrevista_ok">Falta entrevista</option><option value="ok">Cumple las tres</option></select>
+      <select id="fE" aria-label="Estado"><option value="">Todo estado</option><option value="inscripto">Inscripto</option><option value="seleccionado">Seleccionado</option><option value="suplente">Suplente</option><option value="no_seleccionado">No seleccionado</option></select></div>
+    <div class="acc"><p id="cta"></p><button class="btn sec" id="bAct">Actualizar</button><button class="btn" id="bCsv">Descargar para Excel</button></div>
+    <div id="lista"></div>
+  </section>
+  <section id="t_resumen" hidden><div class="gr" id="gr"></div></section>
+  <section id="t_config" hidden><form class="cfg" id="cfg">
+    <label class="chk"><input type="checkbox" id="cA"><span>Inscripción abierta</span></label>
+    <label>Último día para inscribirse<span class="ay" style="display:block">Se cierra sola al terminar ese día. Si lo dejás vacío, no tiene fecha de cierre.</span><input type="date" id="cF"></label>
+    <button class="btn">Guardar cambios</button>
+    <div><label for="cL">Link para compartir</label><input id="cL" readonly><p style="margin-top:10px"><button type="button" class="btn sec" id="bL">Copiar link</button></p></div>
+  </form></section>
+</div>
+<dialog id="dlg" aria-labelledby="dT"><div class="dlg" id="dC"></div></dialog>
+<div id="ok" role="status" hidden></div><div id="imp"></div>
+<script src="config.js"></script><script src="encuesta.js"></script><script src="supabase.js"></script>
+<script>
+const $=s=>document.querySelector(s),h=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const EST={inscripto:'Inscripto',seleccionado:'Seleccionado',suplente:'Suplente',no_seleccionado:'No seleccionado'},pad=n=>String(n).padStart(3,'0');
+const fe=d=>new Date(d).toLocaleString('es-AR',{dateStyle:'short',timeStyle:'short'});
+const CAMPOS=[['jerarquia','Jerarquía'],['escalafon','Escalafón'],['dni','DNI'],['lp','L.P.'],['antiguedad','Años de servicio'],['unidad','Unidad'],['jefe','Jefe directo'],['sexo','Sexo'],['direccion','Dirección'],['localidad','Localidad'],['celular','Celular'],['correo','Correo'],['creado','Fecha de inscripción']];
+let sb,X=[],tO;
+const ok=m=>{$('#ok').textContent=m;$('#ok').hidden=false;clearTimeout(tO);tO=setTimeout(()=>$('#ok').hidden=true,2800)};
+const val=(d,k)=>k=='creado'?fe(d[k]):d[k]??'';
+const rv=(q,v)=>v==null?'':q.tipo=='escala'?Object.entries(v).map(([a,b])=>`${a}: ${b} de 5`).join('\n'):Array.isArray(v)?v.join(', '):String(v);
+const wa=c=>{let n=c.replace(/\D/g,'').replace(/^0/,'');if(n.startsWith('54'))n=n.slice(2).replace(/^9/,'');return'549'+n};
+
+const cargarS=s=>new Promise(r=>{const e=document.createElement('script');e.src=s;e.onload=e.onerror=()=>r();document.head.append(e)});
+(async()=>{
+  let c=window.CSI_CONFIG||{};if(!c.url)await cargarS('../CONVOCATORIA-DOCENTE/config.js');
+  c=c.url?c:window.REGISTRO_CONFIG;$('#login').hidden=false;
+  if(!c?.url){$('#lE').textContent='Falta la conexión con Supabase: revisá el archivo config.js.';return}
+  sb=supabase.createClient(c.url.replace(/\/+$/,''),c.key);
+  const{data}=await sb.auth.getSession();if(data.session)entrar();
+})();
+$('#login').onsubmit=async e=>{e.preventDefault();if(!sb)return;$('#lE').textContent='';
+  const{error}=await sb.auth.signInWithPassword({email:$('#lU').value.trim(),password:$('#lP').value});
+  if(error)$('#lE').textContent=/invalid/i.test(error.message)?'Correo o contraseña incorrectos.':'No se pudo ingresar. Revisá tu conexión.';else entrar()};
+$('#bSalir').onclick=async()=>{await sb.auth.signOut({scope:'local'});location.reload()};
+async function entrar(){
+  const{data,error}=await sb.rpc('csi_es_admin');
+  if(error){$('#lE').textContent=/csi_es_admin|schema cache/i.test(error.message)?'Falta correr inscripcion.sql en Supabase.':'No se pudo conectar. Probá de nuevo.';return}
+  if(!data){$('#lE').textContent='Ese correo no está habilitado para este panel.';return}
+  $('#login').hidden=true;$('#app').hidden=$('#bSalir').hidden=false;
+  const r=await sb.from('csi_config').select('*').eq('id',1).single();if(r.data){$('#cA').checked=r.data.abierta;$('#cF').value=r.data.cierre||''}
+  $('#cL').value=location.href.replace(/panel\.html.*$/,'');traer();
+}
+async function traer(){const{data,error}=await sb.from('csi_inscriptos').select('*').order('nro',{ascending:false});if(error)return ok('No se pudo actualizar el listado');X=data;pintar();return true}
+const nor=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function filtrar(){const q=nor($('#fQ').value.trim()).split(/\s+/),j=$('#fJ').value,p=$('#fP').value,s=$('#fE').value;
+  return X.filter(d=>{const t=nor([d.nombre,d.apellido,d.dni,d.lp,d.unidad,d.localidad].join(' '));return q.every(w=>t.includes(w))&&(!j||d.jerarquia==j)&&(!s||d.estado==s)&&(!p||(p=='ok'?d.nota_ok&&d.informe_ok&&d.entrevista_ok:!d[p]))})}
+function pintar(){
+  const n=f=>X.filter(f).length;
+  $('#num').innerHTML=[[X.length,'Inscriptos'],[n(d=>d.nota_ok),'Notas recibidas'],[n(d=>d.informe_ok),'Informes recibidos'],[n(d=>d.entrevista_ok),'Entrevistas hechas'],[n(d=>d.estado=='seleccionado')+' / 30','Seleccionados']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
+  const L=filtrar();$('#cta').textContent=L.length==X.length?`${X.length} ${X.length==1?'inscripto':'inscriptos'}`:`${L.length} de ${X.length}`;
+  $('#lista').innerHTML=L.map(d=>`<button class="fila" data-n="${d.nro}"><span class="n">${pad(d.nro)}</span><span><b>${h(d.apellido)}, ${h(d.nombre)}</b><small>${h(d.jerarquia)}, L.P. ${h(d.lp)}</small></span><span><small>${h(d.unidad)}, ${h(d.localidad)}</small></span><span class="pr">${[['nota_ok','Nota'],['informe_ok','Informe'],['entrevista_ok','Entrevista']].map(([k,t])=>`<i class="${d[k]?'si':''}">${d[k]?'✓ ':''}${t}</i>`).join('')}</span><span class="est ${d.estado}">${EST[d.estado]}</span></button>`).join('')||`<p class="vacio">${X.length?'Nadie coincide con esos filtros.':'Todavía no hay inscriptos. Compartí el link desde Configuración.'}</p>`;
+  $('#gr').innerHTML=X.length?ENCUESTA.filter(q=>q.tipo!='texto').map(q=>{
+    const R=X.map(d=>d.encuesta?.[q.id]).filter(v=>v!=null);let F;
+    if(q.tipo=='escala')F=q.op.map(o=>{const v=R.map(r=>r[o]).filter(Boolean),m=v.length?v.reduce((a,b)=>a+b)/v.length:0;return[o,m.toFixed(1).replace('.',',')+' de 5',m/5*100]});
+    else F=q.op.map(o=>{const c=R.filter(r=>[].concat(r).includes(o)).length;return[o,c,c/X.length*100]}).sort((a,b)=>b[2]-a[2]);
+    return`<div><h3>${h(q.t)}</h3>${q.tipo=='escala'?'<p class="ay">Promedio de cada punto</p>':''}${F.map(([a,b,w])=>`<div class="bar"><div><span>${h(a)}</span><b>${b}</b></div><i style="--w:${w}%"></i></div>`).join('')}</div>`}).join(''):'<p class="vacio">El resumen aparece cuando haya inscriptos.</p>';
+}
+for(const i of['fQ','fJ','fP','fE'])$('#'+i).addEventListener('input',pintar);
+$('#bAct').onclick=async()=>{if(await traer())ok('Listado actualizado')};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!$('#app').hidden&&!$('#dlg').open)traer()});
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>document.querySelectorAll('.tabs button').forEach(x=>{x.setAttribute('aria-selected',x==b);$('#t_'+x.dataset.t).hidden=x!=b}));
+const datos=d=>`<dl class="rev">${CAMPOS.filter(([k])=>val(d,k)!=='').map(([k,t])=>`<div><dt>${t}</dt><dd>${h(val(d,k))}</dd></div>`).join('')}</dl>`;
+const resp=d=>ENCUESTA.map(q=>[q,rv(q,d.encuesta?.[q.id])]).filter(x=>x[1]).map(([q,v])=>`<div class="resp"><h4>${h(q.t)}</h4><p>${h(v)}</p></div>`).join('');
+$('#lista').onclick=e=>{const b=e.target.closest('.fila');if(b)abrir(+b.dataset.n)};
+function abrir(n){
+  const d=X.find(x=>x.nro==n);
+  $('#dC').innerHTML=`<div class="tit"><div><h2 id="dT">${h(d.apellido)}, ${h(d.nombre)}</h2><p class="ay">Inscripción N.º ${pad(d.nro)}</p></div><button class="btn sec" id="xC">Cerrar</button></div>
+  <div class="seg"><h3>Seguimiento</h3>${[['nota_ok','Nota personal recibida'],['informe_ok','Informe del Jefe directo recibido'],['entrevista_ok','Entrevista realizada']].map(([k,t])=>`<label class="chk"><input type="checkbox" id="s_${k}" ${d[k]?'checked':''}><span>${t}</span></label>`).join('')}
+  <label>Estado<select id="s_estado">${Object.entries(EST).map(([k,t])=>`<option value="${k}" ${d.estado==k?'selected':''}>${t}</option>`).join('')}</select></label>
+  <label>Observaciones<textarea id="s_obs" maxlength="2000">${h(d.observaciones)}</textarea></label><button class="btn" id="xG">Guardar seguimiento</button></div>
+  <h3>Datos</h3>${datos(d)}<h3>Encuesta</h3>${resp(d)}
+  <div class="pie"><a class="btn sec" target="_blank" rel="noopener" href="https://wa.me/${wa(d.celular)}">WhatsApp</a><button class="btn sec" id="xP">Imprimir ficha o PDF</button><button class="btn mal" id="xB">Eliminar</button></div>`;
+  $('#xC').onclick=()=>$('#dlg').close();
+  $('#xG').onclick=async()=>{const u={nota_ok:$('#s_nota_ok').checked,informe_ok:$('#s_informe_ok').checked,entrevista_ok:$('#s_entrevista_ok').checked,estado:$('#s_estado').value,observaciones:$('#s_obs').value.trim()||null};
+    const{data,error}=await sb.from('csi_inscriptos').update(u).eq('nro',n).select('nro');if(error||!data.length)return alert('No se pudo guardar. Probá de nuevo.');Object.assign(d,u);pintar();$('#dlg').close();ok('Seguimiento guardado')};
+  $('#xP').onclick=()=>{$('#imp').innerHTML=`<header><img src="escudo.png" alt=""><div><b>DCFyCCCO · Curso de Suboficiales Instructores Policiales 2027</b><h1>${h(d.apellido)}, ${h(d.nombre)}</h1>Inscripción N.º ${pad(d.nro)} · ${EST[d.estado]}</div></header><h3>Datos</h3>${datos(d)}<h3>Encuesta</h3>${resp(d)}${d.observaciones?`<h3>Observaciones</h3><p>${h(d.observaciones)}</p>`:''}`;print()};
+  $('#xB').onclick=async()=>{if(!confirm(`¿Eliminar la inscripción de ${d.nombre} ${d.apellido}? No se puede recuperar.`))return;const{error}=await sb.from('csi_inscriptos').delete().eq('nro',n);if(error)return alert('No se pudo eliminar.');X=X.filter(x=>x!=d);pintar();$('#dlg').close();ok('Inscripción eliminada')};
+  $('#dlg').showModal();$('#dlg').scrollTop=0;
+}
+$('#bCsv').onclick=()=>{
+  const L=filtrar(),si=b=>b?'Sí':'No',c=v=>{v=String(v??'');if(/^[=+\-@]/.test(v))v="'"+v;return'"'+v.replace(/"/g,'""')+'"'};
+  const F=[['N.º','Apellido','Nombre',...CAMPOS.map(x=>x[1]),'Nota','Informe','Entrevista','Estado','Observaciones',...ENCUESTA.map(q=>q.t)],...L.map(d=>[pad(d.nro),d.apellido,d.nombre,...CAMPOS.map(([k])=>val(d,k)),si(d.nota_ok),si(d.informe_ok),si(d.entrevista_ok),EST[d.estado],d.observaciones,...ENCUESTA.map(q=>rv(q,d.encuesta?.[q.id]).replace(/\n/g,', '))])];
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+F.map(r=>r.map(c).join(';')).join('\r\n')],{type:'text/csv'}));a.download='Inscriptos_Curso_Instructores_2027.csv';a.click()};
+$('#cfg').onsubmit=async e=>{e.preventDefault();const{data,error}=await sb.from('csi_config').update({abierta:$('#cA').checked,cierre:$('#cF').value||null}).eq('id',1).select('id');ok(error||!data.length?'No se pudo guardar. Probá de nuevo.':'Configuración guardada')};
+$('#bL').onclick=async()=>{try{await navigator.clipboard.writeText($('#cL').value)}catch(e){$('#cL').select();document.execCommand('copy')}ok('Link copiado')};
+if('serviceWorker' in navigator&&location.protocol=='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script>
+</body>
+</html>
