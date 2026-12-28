@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="app-version" content="1.1.0">
+<meta name="app-version" content="1.2.0">
 <meta name="robots" content="noindex">
 <title>Panel · Curso de Suboficiales Instructores Policiales 2027</title>
 <meta name="theme-color" content="#0A2458">
@@ -32,7 +32,7 @@ dialog{border:0;border-radius:12px;padding:0;width:min(760px,calc(100vw - 20px))
 .chk{display:flex;gap:12px;align-items:center;font-weight:500;cursor:pointer;min-height:36px}.chk input{width:24px;height:24px;accent-color:var(--azul)}
 .rev{border-top:1.5px solid var(--linea);margin:8px 0 20px}.rev div{display:grid;grid-template-columns:minmax(110px,32%) 1fr;gap:12px;padding:8px 0;border-bottom:1.5px solid var(--linea)}.rev dt{color:var(--suave)}.rev dd{font-weight:600;overflow-wrap:anywhere}
 .resp{margin:12px 0}.resp h4{margin:0;font-size:16px;font-weight:500;color:var(--suave)}.resp p{white-space:pre-wrap;overflow-wrap:anywhere;font-weight:500}
-.pie{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.btn.mal{color:var(--mal);border-color:var(--mal);background:#fff}.btn.mal:hover{background:var(--mal);color:#fff}
+.arch{display:grid;gap:10px;margin:10px 0 24px}.arch div{display:flex;flex-wrap:wrap;align-items:center;gap:10px;border-bottom:1.5px solid var(--linea);padding-bottom:10px}.arch b{flex:1 1 200px;font-weight:600}.arch span{color:var(--suave)}.pie{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.btn.mal{color:var(--mal);border-color:var(--mal);background:#fff}.btn.mal:hover{background:var(--mal);color:#fff}
 .gr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:30px 44px}.bar{margin-top:9px}.bar div{display:flex;justify-content:space-between;gap:10px;font-size:16px}.bar b{font-variant-numeric:tabular-nums}.bar i{display:block;height:10px;background:#DCE8F6;border-radius:3px;overflow:hidden}.bar i:before{content:"";display:block;height:100%;width:var(--w);background:var(--vivo)}
 .cfg{max-width:540px;display:grid;gap:22px}#ok{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--noche);color:#fff;padding:12px 22px;border-radius:9px;font-weight:600;z-index:9;max-width:90vw}
 #imp{display:none}
@@ -75,7 +75,7 @@ dialog{border:0;border-radius:12px;padding:0;width:min(760px,calc(100vw - 20px))
 const $=s=>document.querySelector(s),h=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const EST={inscripto:'Inscripto',seleccionado:'Seleccionado',suplente:'Suplente',no_seleccionado:'No seleccionado'},pad=n=>String(n).padStart(3,'0');
 const fe=d=>new Date(d).toLocaleString('es-AR',{dateStyle:'short',timeStyle:'short'});
-const CAMPOS=[['jerarquia','Jerarquía'],['escalafon','Escalafón'],['dni','DNI'],['lp','L.P.'],['antiguedad','Años de servicio'],['unidad','Unidad'],['jefe','Jefe directo'],['sexo','Sexo'],['direccion','Dirección'],['localidad','Localidad'],['celular','Celular'],['correo','Correo'],['creado','Fecha de inscripción']];
+const CAMPOS=[['jerarquia','Jerarquía'],['escalafon','Escalafón'],['dni','DNI'],['lp','L.P.'],['antiguedad','Años de servicio'],['unidad','Unidad'],['jefe','Jefe directo'],['sexo','Sexo'],['direccion','Dirección'],['localidad','Localidad'],['celular','Celular'],['celular2','Otro celular'],['correo','Correo'],['creado','Fecha de inscripción']];
 let sb,X=[],tO;
 const ok=m=>{$('#ok').textContent=m;$('#ok').hidden=false;clearTimeout(tO);tO=setTimeout(()=>$('#ok').hidden=true,2800)};
 const val=(d,k)=>k=='creado'?fe(d[k]):d[k]??'';
@@ -108,7 +108,7 @@ function filtrar(){const q=nor($('#fQ').value.trim()).split(/\s+/),j=$('#fJ').va
   return X.filter(d=>{const t=nor([d.nombre,d.apellido,d.dni,d.lp,d.unidad,d.localidad].join(' '));return q.every(w=>t.includes(w))&&(!j||d.jerarquia==j)&&(!s||d.estado==s)&&(!p||(p=='ok'?d.nota_ok&&d.informe_ok&&d.entrevista_ok:!d[p]))})}
 function pintar(){
   const n=f=>X.filter(f).length;
-  $('#num').innerHTML=[[X.length,'Inscriptos'],[n(d=>d.nota_ok),'Notas recibidas'],[n(d=>d.informe_ok),'Informes recibidos'],[n(d=>d.entrevista_ok),'Entrevistas hechas'],[n(d=>d.estado=='seleccionado')+' / 30','Seleccionados']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
+  $('#num').innerHTML=[[X.length,'Inscriptos'],[n(d=>d.nota_ok),'Notas recibidas'],[n(d=>d.informe_ok),'Informes recibidos'],[n(d=>d.entrevista_ok),'Entrevistas hechas'],[n(d=>d.estado=='seleccionado'),'Seleccionados']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
   const L=filtrar();$('#cta').textContent=L.length==X.length?`${X.length} ${X.length==1?'inscripto':'inscriptos'}`:`${L.length} de ${X.length}`;
   $('#lista').innerHTML=L.map(d=>`<button class="fila" data-n="${d.nro}"><span class="n">${pad(d.nro)}</span><span><b>${h(d.apellido)}, ${h(d.nombre)}</b><small>${h(d.jerarquia)}, L.P. ${h(d.lp)}</small></span><span><small>${h(d.unidad)}, ${h(d.localidad)}</small></span><span class="pr">${[['nota_ok','Nota'],['informe_ok','Informe'],['entrevista_ok','Entrevista']].map(([k,t])=>`<i class="${d[k]?'si':''}">${d[k]?'✓ ':''}${t}</i>`).join('')}</span><span class="est ${d.estado}">${EST[d.estado]}</span></button>`).join('')||`<p class="vacio">${X.length?'Nadie coincide con esos filtros.':'Todavía no hay inscriptos. Compartí el link desde Configuración.'}</p>`;
   $('#gr').innerHTML=X.length?ENCUESTA.filter(q=>q.tipo!='texto').map(q=>{
@@ -130,13 +130,15 @@ function abrir(n){
   <div class="seg"><h3>Seguimiento</h3>${[['nota_ok','Nota personal recibida'],['informe_ok','Informe del Jefe directo recibido'],['entrevista_ok','Entrevista realizada']].map(([k,t])=>`<label class="chk"><input type="checkbox" id="s_${k}" ${d[k]?'checked':''}><span>${t}</span></label>`).join('')}
   <label>Estado<select id="s_estado">${Object.entries(EST).map(([k,t])=>`<option value="${k}" ${d.estado==k?'selected':''}>${t}</option>`).join('')}</select></label>
   <label>Observaciones<textarea id="s_obs" maxlength="2000">${h(d.observaciones)}</textarea></label><button class="btn" id="xG">Guardar seguimiento</button></div>
+  <h3>Documentación</h3><div class="arch">${[['nota','Nota personal'],['informe','Informe del Jefe directo']].map(([k,t])=>{const L=d.docs?.[k]||[];return`<div><b>${t}</b>${L.length?L.map((a,i)=>`<button type="button" class="btn sec" data-a="${h(a.path)}">Ver${L.length>1?' hoja '+(i+1):''}</button>`).join(''):`<span>${d[k+'_ok']?'Recibida en papel':'No la subió'}</span>`.replace('No la subió',k=='nota'?'No la subió':'No lo subió').replace('Recibida',k=='nota'?'Recibida':'Recibido')}</div>`}).join('')}</div>
   <h3>Datos</h3>${datos(d)}<h3>Encuesta</h3>${resp(d)}
   <div class="pie"><a class="btn sec" target="_blank" rel="noopener" href="https://wa.me/${wa(d.celular)}">WhatsApp</a><button class="btn sec" id="xP">Imprimir ficha o PDF</button><button class="btn mal" id="xB">Eliminar</button></div>`;
   $('#xC').onclick=()=>$('#dlg').close();
+  $('#dC').querySelectorAll('[data-a]').forEach(b=>b.onclick=async()=>{const w=open('','_blank');const{data,error}=await sb.storage.from('csi-docs').createSignedUrl(b.dataset.a,600);if(error){w?.close();return alert('No se pudo abrir el archivo. Probá de nuevo.')}if(w)w.location=data.signedUrl;else location.href=data.signedUrl});
   $('#xG').onclick=async()=>{const u={nota_ok:$('#s_nota_ok').checked,informe_ok:$('#s_informe_ok').checked,entrevista_ok:$('#s_entrevista_ok').checked,estado:$('#s_estado').value,observaciones:$('#s_obs').value.trim()||null};
     const{data,error}=await sb.from('csi_inscriptos').update(u).eq('nro',n).select('nro');if(error||!data.length)return alert('No se pudo guardar. Probá de nuevo.');Object.assign(d,u);pintar();$('#dlg').close();ok('Seguimiento guardado')};
   $('#xP').onclick=()=>{$('#imp').innerHTML=`<header><img src="escudo.png" alt=""><div><b>DCFyCCCO · Curso de Suboficiales Instructores Policiales 2027</b><h1>${h(d.apellido)}, ${h(d.nombre)}</h1>Inscripción N.º ${pad(d.nro)} · ${EST[d.estado]}</div></header><h3>Datos</h3>${datos(d)}<h3>Encuesta</h3>${resp(d)}${d.observaciones?`<h3>Observaciones</h3><p>${h(d.observaciones)}</p>`:''}`;print()};
-  $('#xB').onclick=async()=>{if(!confirm(`¿Eliminar la inscripción de ${d.nombre} ${d.apellido}? No se puede recuperar.`))return;const{error}=await sb.from('csi_inscriptos').delete().eq('nro',n);if(error)return alert('No se pudo eliminar.');X=X.filter(x=>x!=d);pintar();$('#dlg').close();ok('Inscripción eliminada')};
+  $('#xB').onclick=async()=>{if(!confirm(`¿Eliminar la inscripción de ${d.nombre} ${d.apellido}? No se puede recuperar.`))return;const{error}=await sb.from('csi_inscriptos').delete().eq('nro',n);if(error)return alert('No se pudo eliminar.');const F=['nota','informe'].flatMap(k=>(d.docs?.[k]||[]).map(a=>a.path));if(F.length)await sb.storage.from('csi-docs').remove(F);X=X.filter(x=>x!=d);pintar();$('#dlg').close();ok('Inscripción eliminada')};
   $('#dlg').showModal();$('#dlg').scrollTop=0;
 }
 $('#bCsv').onclick=()=>{
