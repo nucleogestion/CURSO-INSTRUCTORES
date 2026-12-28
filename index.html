@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="app-version" content="1.5.0">
+<meta name="app-version" content="1.7.0">
 <title>Preinscripción · Curso de Suboficiales Instructores Policiales 2027</title>
 <meta name="description" content="Requisitos e preinscripción online. Departamento Centro de Formación y Capacitación Cutral-Có – Plaza Huincul.">
 <meta name="theme-color" content="#0A2458">
@@ -204,7 +204,7 @@ footer{background:var(--noche);color:#CFE0F5;padding:24px 20px 30px;text-align:c
     </ol></main>
 </div>
 
-<footer><p>Consultas: Secretaría Académica DCFyCCCO, <a href="tel:+542948451927">2948 451927</a></p><p>Desarrollado por MLF · Secretaría Académica DCFyCCCO</p></footer>
+<footer><p>Consultas: Secretaría Académica DCFyCCCO, <a href="tel:+542994015430">2994 015430</a></p><p>Desarrollado por MLF · Secretaría Académica DCFyCCCO</p></footer>
 
 <script src="config.js"></script>
 <script src="encuesta.js"></script>
@@ -307,8 +307,8 @@ $('#f').onsubmit=async e=>{
     ver('fin');$('#finT').focus({preventScroll:true});
   }catch(x){
     const m=String(x.message||x);
-    $('#eGral').textContent=/YA_INSCRIPTO/.test(m)?'Ya hay una preinscripción con ese DNI. Si necesitás corregir un dato, llamá al 2948 451927.'
-      :/CERRADA/.test(m)?'La preinscripción está cerrada. Consultas al 2948 451927.'
+    $('#eGral').textContent=/YA_INSCRIPTO/.test(m)?'Ya hay una preinscripción con ese DNI. Si necesitás corregir un dato, llamá al 2994 015430.'
+      :/CERRADA/.test(m)?'La preinscripción está cerrada. Consultas al 2994 015430.'
       :/\b(DNI|LP|FALTA_\w+)\b/.test(m)?'Hay un dato incompleto. Volvé a «Tus datos» y revisalos.'
       :'No se pudo enviar. Revisá tu conexión y probá de nuevo: tus respuestas siguen cargadas.';
   }
@@ -331,7 +331,7 @@ $('#bConst').onclick=async()=>{
   T(`${D.jerarquia} · DNI ${D.dni} · L.P. ${D.lp}`,832,'600 38px "Barlow Condensed"','#17294D');
   T(new Date(listo.creado).toLocaleString('es-AR',{dateStyle:'long',timeStyle:'short',timeZone:'America/Argentina/Buenos_Aires'}),886,'600 34px "Barlow Condensed"','#4C6087');
   T('La selección sigue con el análisis del legajo digital y la entrevista.',972,'600 32px "Barlow Condensed"','#17294D');
-  T('Secretaría Académica DCFyCCCO · 2948 451927',1022,'600 32px "Barlow Condensed"','#4C6087');
+  T('Secretaría Académica DCFyCCCO · 2994 015430',1022,'600 32px "Barlow Condensed"','#4C6087');
   c.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=`Constancia_Preinscripcion_${String(listo.nro).padStart(3,'0')}.png`;a.click()});
 };
 async function api(p,body){
@@ -349,7 +349,7 @@ const cargar=s=>new Promise(r=>{const e=document.createElement('script');e.src=s
     const [k]=await api('csi_config?select=*&id=eq.1');
     if(k.cierre)k.cierre=k.cierre.slice(0,10);
     const hs=k.cierre&&k.cierre_hora?k.cierre_hora.slice(0,5):'',fin=k.cierre?new Date(k.cierre+(hs?`T${hs}:00-03:00`:'T23:59:59-03:00')):null;
-    if(!k.abierta||(fin&&Date.now()>=+fin)){$('#ctaT').textContent='Preinscripción cerrada';$('#ctaP').textContent='Por consultas, comunicate con la Secretaría Académica al 2948 451927.';$('#estado').textContent='La preinscripción está cerrada.';document.querySelectorAll('[data-ir]').forEach(b=>b.hidden=true);$('#barra').hidden=true;document.body.classList.remove('conbarra')}
+    if(!k.abierta||(fin&&Date.now()>=+fin)){$('#ctaT').textContent='Preinscripción cerrada';$('#ctaP').textContent='Por consultas, comunicate con la Secretaría Académica al 2994 015430.';$('#estado').textContent='La preinscripción está cerrada.';document.querySelectorAll('[data-ir]').forEach(b=>b.hidden=true);$('#barra').hidden=true;document.body.classList.remove('conbarra')}
     else if(k.cierre){const d=new Date(k.cierre+'T12:00').toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'long'}).replace(',','');$('#estado').innerHTML=`Preinscripción abierta <b>del 28 de diciembre <span class="nw">al ${h(d)}${hs?', '+hs+' h':' inclusive'}</span></b>`;$('#ctaP').textContent=`Tenés tiempo hasta el ${d}${hs?' a las '+hs+' h':' inclusive'}. Tené a mano tu DNI y tu L.P.`}
     else{$('#estado').textContent='Preinscripción abierta';$('#ctaP').textContent='Te lleva unos minutos. Tené a mano tu DNI y tu L.P.'}
   }catch(e){}
