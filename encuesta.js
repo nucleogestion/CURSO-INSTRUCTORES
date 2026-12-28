@@ -8,7 +8,7 @@ window.ENCUESTA = [
   {id:"reforzar", t:"¿Qué áreas te gustaría aprender o reforzar?", ayuda:"Podés marcar varias.", tipo:"varias", req:1, op:TEMAS},
   {id:"auto", t:"¿Cómo te ves hoy en cada punto?", ayuda:"1 es «me cuesta» y 5 es «me siento muy seguro».", tipo:"escala", req:1, op:["Hablar frente a un grupo","Planificar una clase","Trabajar en equipo","Usar la computadora","Resistencia física"]},
   {id:"cualidades", grupo:"Vos como instructor", t:"¿Qué cualidades te describen mejor?", ayuda:"Elegí hasta 3.", tipo:"varias", tope:3, req:1, op:["Paciencia","Disciplina","Liderazgo","Escucha","Claridad para explicar","Responsabilidad","Ejemplo personal","Creatividad","Compañerismo"]},
-  {id:"motivo", t:"¿Por qué querés ser Suboficial Instructor?", ayuda:"En pocas palabras. No reemplaza la nota personal.", tipo:"texto", req:1, max:900},
+  {id:"motivo", t:"¿Por qué querés ser Suboficial Instructor?", ayuda:"En pocas palabras.", tipo:"texto", req:1, max:900},
   {id:"situacion", t:"Un aspirante se equivoca varias veces en el mismo ejercicio. ¿Qué harías?", tipo:"texto", req:1, max:900},
   {id:"aporte", t:"¿Qué te gustaría aportar a la formación de los futuros Agentes?", tipo:"texto", max:900},
   {id:"extra", t:"¿Hay algo más que quieras contarnos?", tipo:"texto", max:600}

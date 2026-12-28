@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="app-version" content="1.2.0">
-<title>Inscripción · Curso de Suboficiales Instructores Policiales 2027</title>
-<meta name="description" content="Requisitos e inscripción online. Departamento Centro de Formación y Capacitación Cutral-Có – Plaza Huincul.">
+<meta name="app-version" content="1.5.0">
+<title>Preinscripción · Curso de Suboficiales Instructores Policiales 2027</title>
+<meta name="description" content="Requisitos e preinscripción online. Departamento Centro de Formación y Capacitación Cutral-Có – Plaza Huincul.">
 <meta name="theme-color" content="#0A2458">
 <link rel="icon" href="icono-192.png">
 <link rel="stylesheet" href="base.css">
@@ -27,7 +27,7 @@ html{scroll-behavior:smooth}.nw{white-space:nowrap}
 .para{font:600 21px/1.25 "Barlow Condensed",sans-serif;text-wrap:balance}.para b{display:block;font-size:clamp(21px,6.3vw,38px);font-weight:700;white-space:nowrap}
 @media(max-width:640px){.tapa h1{margin:16px 0 14px}.tapa h1 img{width:min(88%,400px)}.tapa .esc{width:76px}.dep{font-size:19px}}
 .tapa .btn{margin-top:20px;font-size:28px;min-width:min(100%,300px)}
-.estado{font-weight:500;margin-top:12px}
+.estado{display:inline-block;font:700 clamp(21px,5.6vw,27px)/1.2 "Barlow Condensed",sans-serif;color:var(--noche);background:linear-gradient(90deg,var(--celeste),#C9E8FF);padding:10px 30px 11px;margin:18px 0 2px;clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%)}.estado b{display:block;font-weight:700}.estado:empty{display:none}
 .franja{position:relative;margin-top:-7vw;background:#fff;clip-path:polygon(0 7vw,100% 0,100% calc(100% - 7vw),0 100%);padding:.9vw 0}
 .franja>div{background:var(--celeste);clip-path:polygon(0 7vw,100% 0,100% calc(100% - 7vw),0 100%);padding:1.5vw 0}
 .foto{display:block;width:100%;height:clamp(300px,56vw,760px);object-fit:cover;object-position:50% 45%;clip-path:polygon(0 7vw,100% 0,100% calc(100% - 7vw),0 100%)}
@@ -64,8 +64,8 @@ html{scroll-behavior:smooth}.nw{white-space:nowrap}
 .lado{padding:16px 20px 30px;clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),0 100%)}
 .lado .marca{display:flex;align-items:center;gap:12px;font:700 20px/1.12 "Barlow Condensed",sans-serif}.lado .marca img{width:46px;height:auto}
 .lado .foto2{display:none}
-.pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:16px}
-.pasos li{font:600 clamp(15.5px,4.4vw,18px)/1.2 "Barlow Condensed",sans-serif;color:#CFE4FB}.pasos li:before{content:"";display:block;height:9px;margin-bottom:7px;background:linear-gradient(90deg,var(--celeste) var(--v,0%),rgba(255,255,255,.24) 0);transform:skewX(-24deg)}
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:16px}
+.pasos li{font:600 18px/1.2 "Barlow Condensed",sans-serif;color:#CFE4FB}.pasos li:before{content:"";display:block;height:9px;margin-bottom:7px;background:linear-gradient(90deg,var(--celeste) var(--v,0%),rgba(255,255,255,.24) 0);transform:skewX(-24deg)}
 .pasos .ya{--v:100%}.pasos .on{color:#fff;font-weight:700}
 .cuerpo{padding:26px 20px 40px;max-width:760px;margin:0 auto}
 .cuerpo h2{font-size:clamp(38px,10vw,54px)}
@@ -97,9 +97,6 @@ input:focus-visible,textarea:focus-visible{outline:2px solid var(--vivo)!importa
 .nav{display:flex;gap:4px;margin-top:34px}.nav .btn{flex:1;padding-inline:20px;white-space:nowrap;font-size:23px}.nav .sec{flex:0 1 130px}
 .rev{margin-top:20px}.rev div{display:grid;grid-template-columns:minmax(104px,33%) 1fr;gap:14px;padding:11px 14px}.rev div:nth-child(odd){background:#EDF4FC}.rev dt{color:var(--suave)}.rev dd{font-weight:600;overflow-wrap:anywhere}
 .chk{display:flex;gap:14px;align-items:flex-start;font-weight:500;cursor:pointer}.chk input{width:28px;height:28px;flex:none;margin:0;accent-color:var(--azul)}
-.doc{background:#EDF4FC;border-bottom:3px solid #8FA9CB;padding:18px}.doc.mal{border-color:var(--mal)}.doc h3{font-size:25px}.doc .btn{position:relative;overflow:hidden;margin-top:14px;min-height:52px;font-size:21px;padding:10px 28px}.doc .btn input{position:absolute;inset:0;opacity:0;width:100%;height:100%;min-height:0;margin:0;cursor:pointer;font-size:0}.doc .btn:focus-within{box-shadow:inset 0 0 0 4px var(--celeste)}
-.doc ul{list-style:none;margin-top:12px;display:grid;gap:8px}.doc li{display:flex;align-items:center;gap:12px;background:#fff;padding:9px 12px;font-weight:600}.doc li span{flex:1;overflow-wrap:anywhere;min-width:0}.doc li button{border:0;background:none;color:var(--mal);font-weight:600;min-height:44px;padding:0 6px;cursor:pointer;text-decoration:underline}.doc .bien{color:var(--bien);font-weight:600;margin-top:8px}
-.yains{margin-top:22px!important}.lnk{background:none;border:0;color:#fff;font:700 21px "Barlow Condensed",sans-serif;text-decoration:underline;text-underline-offset:4px;min-height:44px;cursor:pointer}.lado2{padding:16px 20px 26px;clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),0 100%)}.lado2 .marca{display:flex;align-items:center;gap:12px;font:700 20px/1.12 "Barlow Condensed",sans-serif;max-width:760px;margin:0 auto}.lado2 img{width:46px;height:auto}#docs{min-height:80dvh;background:#fff}
 /* final */
 .cred{color:#fff;text-align:center;padding:30px 20px 62px;clip-path:polygon(0 0,100% 0,100% calc(100% - 34px),0 100%)}
 .cred h2{color:#fff}.cred .nro{font:400 clamp(120px,36vw,190px)/1 Anton,sans-serif;margin:8px 0;text-shadow:0 5px 0 #0B2C6E,0 12px 20px rgba(3,14,44,.4)}.cred #finD{font:700 24px/1.2 "Barlow Condensed",sans-serif;margin-bottom:22px;text-wrap:balance}
@@ -118,7 +115,7 @@ footer{background:var(--noche);color:#CFE0F5;padding:24px 20px 30px;text-align:c
  .lado .foto2{display:block;margin:auto -60px 0 -40px;height:38dvh;object-fit:cover;object-position:0 60%;width:calc(100% + 100px);clip-path:polygon(0 50px,100% 0,100% 100%,0 100%)}
  .cuerpo{width:100%;padding:46px 44px 60px 20px;margin:0}
  .dos{grid-template-columns:1fr 1fr}.preg .ops.tiles{grid-template-columns:repeat(3,1fr)}
- #fin .cuerpo,#docs .cuerpo{margin:0 auto;padding:40px 20px 60px}.nav{max-width:520px}
+ #fin .cuerpo{margin:0 auto;padding:40px 20px 60px}.nav{max-width:520px}
 }
 </style>
 </head>
@@ -131,8 +128,8 @@ footer{background:var(--noche);color:#CFE0F5;padding:24px 20px 30px;text-align:c
     <p class="dep">Departamento Centro de Formación y Capacitación Cutral-Có – Plaza Huincul</p>
     <h1><picture><source media="(max-width:640px)" srcset="titulo-celular.webp" width="900" height="620"><img src="titulo.webp" alt="Curso de Suboficiales Instructores Policiales 2027" width="1100" height="193"></picture></h1>
     <p class="para">Destinado a efectivos policiales con jerarquía desde <b>Cabo Primero hasta Sargento Primero</b></p>
-    <button class="btn luz" data-ir>Inscribirme</button>
-    <p class="estado" id="estado"></p>
+    <p class="estado" id="estado">Preinscripción abierta <b>del 28 de diciembre <span class="nw">al lunes 4 de enero, 10:00 h</span></b></p><br>
+    <button class="btn luz" data-ir>Preinscribirme</button>
   </div></header>
   <div class="franja"><div><img class="foto" src="foto.webp" alt="Entrada del Centro de Formación y Capacitación, con el cartel y la bandera argentina"></div></div>
   <main>
@@ -143,11 +140,11 @@ footer{background:var(--noche);color:#CFE0F5;padding:24px 20px 30px;text-align:c
         <ul class="ley"><li><i></i>Cursado</li><li><i class="f"></i>Integración</li><li><i class="a"></i>Acto de finalización</li></ul></div>
     </div></section>
     <section class="reqs tex"><div class="w">
-      <h2>Requisitos</h2><p>Para ser seleccionado tenés que cumplir estas tres condiciones, además de completar la inscripción online.</p>
+      <h2>Requisitos</h2><p>Esta es una preinscripción, abierta a todos los efectivos con jerarquía desde Cabo Primero hasta Sargento Primero. Solo completás el formulario online: no tenés que presentar ninguna documentación. Después, la selección sigue estos pasos.</p>
       <ol class="pl">
-        <li><span class="n" aria-hidden="true">1</span><h3>Nota personal</h3><p>Dirigida a tu Jefe directo, donde fundamentás por qué querés realizar el curso. Se eleva por vía jerárquica y la podés subir escaneada al inscribirte.</p></li>
-        <li><span class="n" aria-hidden="true">2</span><h3>Informe del Jefe directo</h3><p>Tu Jefe emite un concepto sobre tu conducta integral e informa si registrás antecedentes negativos en tu legajo. También lo podés subir escaneado.</p></li>
-        <li><span class="n" aria-hidden="true">3</span><h3>Entrevista personal</h3><p>A cargo del Equipo de Trabajo del DCFyCCCO. Te contactamos al celular que dejes en la inscripción.</p></li>
+        <li><span class="n" aria-hidden="true">1</span><h3>Análisis del legajo digital</h3><p>Con tu preinscripción, el DCFyCCCO analiza tu legajo digital. No tenés que enviarlo.</p></li>
+        <li><span class="n" aria-hidden="true">2</span><h3>Entrevista personal</h3><p>Previo análisis del legajo, te contactamos al celular que dejes en la preinscripción para darte el día y la hora.</p></li>
+        <li><span class="n" aria-hidden="true">3</span><h3>Nota e informe</h3><p>Se te solicitan en la etapa de entrevista: una nota personal que fundamente por qué querés hacer el curso y un informe de tu Jefe directo.</p></li>
       </ol></div></section>
     <section class="secc"><div class="w dosc">
       <div><h2>Cómo se cursa</h2><ul class="lista">
@@ -162,14 +159,14 @@ footer{background:var(--noche);color:#CFE0F5;padding:24px 20px 30px;text-align:c
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" aria-hidden="true"><path d="M3 13l6 6L21 5"/></svg><span>Talleres aprobados</span></li>
       </ul></div>
     </div></section>
-    <section class="ulti tex" id="cta"><div class="w"><h2 id="ctaT">Inscripción online</h2><p id="ctaP">Te lleva unos minutos. Tené a mano tu DNI y tu L.P.</p><button class="btn luz" data-ir>Inscribirme</button><p class="yains">¿Ya te inscribiste y te falta la nota o el informe?<br><button type="button" class="lnk" id="bDocs">Subir documentación</button></p></div></section>
+    <section class="ulti tex" id="cta"><div class="w"><h2 id="ctaT">Preinscripción online</h2><p id="ctaP">Tenés tiempo hasta el lunes 4 de enero a las 10:00 h. Tené a mano tu DNI y tu L.P.</p><button class="btn luz" data-ir>Preinscribirme</button></div></section>
   </main>
-  <div class="barra" id="barra"><button class="btn luz" data-ir>Inscribirme</button></div>
+  <div class="barra" id="barra"><button class="btn luz" data-ir>Preinscribirme</button></div>
 </div>
 
 <div id="form" hidden>
   <aside class="lado tex"><div class="marca"><img src="escudo.png" alt="" width="78" height="92"><span>Curso de Suboficiales Instructores Policiales 2027</span></div>
-    <ol class="pasos" aria-label="Pasos"><li>Tus datos</li><li>Encuesta</li><li>Documentos</li><li>Confirmar</li></ol>
+    <ol class="pasos" aria-label="Pasos"><li>Tus datos</li><li>Encuesta</li><li>Confirmar</li></ol>
     <img class="foto2" src="foto.webp" alt=""></aside>
   <main class="cuerpo">
     <form id="f" novalidate>
@@ -182,15 +179,12 @@ footer{background:var(--noche);color:#CFE0F5;padding:24px 20px 30px;text-align:c
       <section data-p="1" hidden><div id="intro"><h2>Queremos conocerte</h2>
         <p style="margin-bottom:28px">No es un examen y no hay respuestas correctas. Nos ayuda a conocerte antes de la entrevista.</p></div>
         <div id="enc"></div></section>
-      <section data-p="2" hidden><h2 tabindex="-1">Documentación</h2>
-        <p>Subí la nota y el informe escaneados o en una foto donde se lean bien. Si todavía no los tenés, seguí igual: los podés subir después con tu DNI y tu número de inscripción.</p>
-        <div class="bloque" id="docsF"></div></section>
-      <section data-p="3" hidden><h2 tabindex="-1">Revisá y confirmá</h2>
-        <p>Una vez enviada, la inscripción no se puede modificar desde acá.</p>
+      <section data-p="2" hidden><h2 tabindex="-1">Revisá y confirmá</h2>
+        <p>Una vez enviada, la preinscripción no se puede modificar desde acá.</p>
         <dl class="rev" id="rev"></dl>
         <div class="bloque">
           <div class="campo" id="c_ok1"><label class="chk"><input type="checkbox" id="ok1"><span>Declaro que los datos son correctos y que tengo disponibilidad para cursar internado del 11 al 22 de enero.</span></label></div>
-          <div class="campo" id="c_ok2"><label class="chk"><input type="checkbox" id="ok2"><span>Entiendo que la inscripción se completa con la nota personal, el informe de mi Jefe directo y la entrevista personal.</span></label></div>
+          <div class="campo" id="c_ok2"><label class="chk"><input type="checkbox" id="ok2"><span>Entiendo que esta es una preinscripción y no asegura la vacante: la selección se hace previo análisis de mi legajo digital y entrevista personal.</span></label></div>
           <p class="ay">Tus datos y respuestas los ve solamente la Secretaría Académica del DCFyCCCO y se usan para la selección y organización del curso.</p>
         </div></section>
       <p id="eGral" class="err" role="alert"></p>
@@ -200,22 +194,15 @@ footer{background:var(--noche);color:#CFE0F5;padding:24px 20px 30px;text-align:c
 </div>
 
 <div id="fin" hidden>
-  <div class="cred tex"><h2 tabindex="-1" id="finT">Inscripción recibida</h2><p>Tu número de inscripción</p>
+  <div class="cred tex"><h2 tabindex="-1" id="finT">Preinscripción recibida</h2><p>Tu número de preinscripción</p>
     <p class="nro" id="finN"></p><p id="finD"></p><button class="btn luz" id="bConst">Guardar constancia</button></div>
   <main class="cuerpo"><h2 style="font-size:clamp(34px,8vw,46px)">Lo que sigue</h2>
-    <ol class="sigue" id="sigue"></ol></main>
+    <ol class="sigue">
+      <li><span aria-hidden="true">1</span><div><h3>Analizamos tu legajo digital</h3><p>No tenés que enviar nada.</p></div></li>
+      <li><span aria-hidden="true">2</span><div><h3>Entrevista personal</h3><p>Te contactamos al celular que dejaste para darte el día y la hora.</p></div></li>
+      <li><span aria-hidden="true">3</span><div><h3>Nota personal e informe de tu Jefe directo</h3><p>Te los solicitamos en esa etapa, no ahora.</p></div></li>
+    </ol></main>
 </div>
-
-<div id="docs" hidden>
-  <header class="lado2 tex"><div class="marca"><img src="escudo.png" alt="" width="46" height="54"><span>Curso de Suboficiales Instructores Policiales 2027</span></div></header>
-  <main class="cuerpo"><h2 tabindex="-1" id="dT">Subir documentación</h2>
-    <form id="fB" novalidate><p id="dP">Ingresá los datos de tu inscripción.</p>
-      <div class="bloque dos"><div class="campo" id="c_bD"><label for="bD">DNI<span class="ay" style="display:block">Sin puntos</span></label><input id="bD" inputmode="numeric" maxlength="12" autocomplete="off"></div>
-      <div class="campo" id="c_bN"><label for="bN">Número de inscripción<span class="ay" style="display:block">Está en tu constancia</span></label><input id="bN" inputmode="numeric" maxlength="6" autocomplete="off"></div></div>
-      <p class="err" id="eB" role="alert"></p><div class="nav"><button type="button" class="btn sec" id="bV1">Volver</button><button class="btn" id="bBus">Buscar</button></div></form>
-    <form id="fS" hidden><div class="bloque" id="docsS"></div><p class="err" id="eS" role="alert"></p><div class="nav"><button type="button" class="btn sec" id="bV2">Volver</button><button class="btn" id="bSub">Enviar archivos</button></div></form>
-    <div id="dOk" hidden><p style="font-size:19px" id="dOkT"></p><div class="nav"><button type="button" class="btn" id="bV3">Volver al inicio</button></div></div>
-  </main></div>
 
 <footer><p>Consultas: Secretaría Académica DCFyCCCO, <a href="tel:+542948451927">2948 451927</a></p><p>Desarrollado por MLF · Secretaría Académica DCFyCCCO</p></footer>
 
@@ -281,52 +268,51 @@ function validar(p){
     else if(c.mail&&!/^\S+@\S+\.\S+$/.test(v))E.push([c.id,'Revisá el correo, parece incompleto.'])}
   if(p==1)for(const q of[ENCUESTA[pre]])if(q.req){const v=D.enc[q.id];
     if(q.tipo=='escala'?Object.keys(v).length<q.op.length:!v.length)E.push(['q_'+q.id,q.tipo=='texto'?'Contanos en pocas palabras.':q.tipo=='escala'?'Elegí un número en cada renglón.':'Elegí al menos una opción.'])}
-  if(p==3)for(const k of['ok1','ok2'])if(!$('#'+k).checked)E.push([k,'Marcá esta casilla para poder enviar.']);
+  if(p==2)for(const k of['ok1','ok2'])if(!$('#'+k).checked)E.push([k,'Marcá esta casilla para poder enviar.']);
   const L=E.map(([i,m])=>marcar(i,m));
   if(L[0]){L[0].scrollIntoView({block:'center'});L[0].querySelector('input,textarea')?.focus({preventScroll:true})}
   return !L.length;
 }
-function ver(v){for(const x of['inicio','form','fin','docs'])$('#'+x).hidden=x!=v;document.body.classList.toggle('conbarra',v=='inicio');scrollTo({top:0,behavior:'instant'})}
+function ver(v){for(const x of['inicio','form','fin'])$('#'+x).hidden=x!=v;document.body.classList.toggle('conbarra',v=='inicio');scrollTo({top:0,behavior:'instant'})}
 function ir(p,q=0,push=true){
   const atras=p<paso||(p==paso&&q<pre);paso=p;pre=q;
   document.querySelectorAll('[data-p]').forEach(s=>s.hidden=+s.dataset.p!=p);
-  document.querySelectorAll('.pasos li').forEach((l,i)=>{l.className=i==p?'on':i<p?'ya':'';l.style.setProperty('--v',i<p?'100%':i>p?'0%':p==1?(q+1)/ENCUESTA.length*100+'%':p==3?'100%':'50%');i==p?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
-  $('#bSig').textContent=p==3?'Enviar inscripción':'Continuar';$('#eGral').textContent='';
+  document.querySelectorAll('.pasos li').forEach((l,i)=>{l.className=i==p?'on':i<p?'ya':'';l.style.setProperty('--v',i<p?'100%':i>p?'0%':p==1?(q+1)/ENCUESTA.length*100+'%':p==2?'100%':'50%');i==p?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});
+  $('#bSig').textContent=p==2?'Enviar preinscripción':'Continuar';$('#eGral').textContent='';
   let foco=document.querySelector(`[data-p="${p}"] h2`);
   if(p==1){$('#intro').hidden=q>0;document.querySelectorAll('.preg').forEach(x=>{x.hidden=+x.dataset.q!=q;x.classList.remove('entra')});
     const x=document.querySelector(`.preg[data-q="${q}"]`);x.style.setProperty('--d',atras?'-28px':'28px');x.classList.add('entra');foco=x.querySelector('legend')||x.querySelector('textarea')}
-  if(p==3)$('#rev').innerHTML=CAMPOS.filter(c=>D[c.id]).map(c=>`<div><dt>${h(c.t)}</dt><dd>${h(D[c.id])}</dd></div>`).join('')+DOCS.map(d=>`<div><dt>${d.t}</dt><dd>${AR[d.id].length?AR[d.id].map(a=>h(a.nombre)).join('<br>'):'Pendiente'}</dd></div>`).join('');
+  if(p==2)$('#rev').innerHTML=CAMPOS.filter(c=>D[c.id]).map(c=>`<div><dt>${h(c.t)}</dt><dd>${h(D[c.id])}</dd></div>`).join('');
   ver('form');if(!foco.matches('textarea')||matchMedia('(min-width:820px)').matches)foco.focus({preventScroll:true});
   if(push&&!PRUEBA)history.pushState({p,q},'');
 }
 addEventListener('popstate',e=>{if(listo){ver('fin');return}e.state&&e.state.p!=null?ir(e.state.p,e.state.q,false):ver('inicio')});
 document.querySelectorAll('[data-ir]').forEach(b=>b.onclick=()=>ir(0));
-$('#bAtras').onclick=()=>!PRUEBA?history.back():paso==3?ir(2):paso==2?ir(1,ENCUESTA.length-1):paso==1?(pre?ir(1,pre-1):ir(0)):ver('inicio');
+$('#bAtras').onclick=()=>!PRUEBA?history.back():paso==2?ir(1,ENCUESTA.length-1):paso==1?(pre?ir(1,pre-1):ir(0)):ver('inicio');
 /* al tocar una opción única pasa sola a la siguiente (con teclado, no) */
 let tAv;$('#enc').addEventListener('click',e=>{if(e.target.type!='radio'||!e.detail||ENCUESTA[pre].tipo!='una')return;clearTimeout(tAv);const n=pre;tAv=setTimeout(()=>{if(paso==1&&pre==n){leer();ir(1,n+1)}},320)});
 /* botón fijo en el celular cuando la portada queda atrás */
 if('IntersectionObserver' in window){const V=new Set,B=[...document.querySelectorAll('.tapa .btn,#cta .btn')],O=new IntersectionObserver(l=>{l.forEach(x=>x.isIntersecting?V.add(x.target):V.delete(x.target));$('#barra').classList.toggle('on',!V.size)});B.forEach(b=>O.observe(b))}
 document.body.classList.add('conbarra');
 $('#f').onsubmit=async e=>{
-  e.preventDefault();leer();if(!validar(paso))return;clearTimeout(tAv);if(paso==0)return ir(1);if(paso==1)return pre<ENCUESTA.length-1?ir(1,pre+1):ir(2);if(paso==2)return ir(3);
+  e.preventDefault();leer();if(!validar(paso))return;clearTimeout(tAv);if(paso==0)return ir(1);if(paso==1)return pre<ENCUESTA.length-1?ir(1,pre+1):ir(2);
   const b=$('#bSig');b.disabled=true;b.textContent='Enviando…';$('#eGral').textContent='';
   try{
     const {enc,...datos}=D;let r;
     if(PRUEBA){await new Promise(s=>setTimeout(s,500));r={nro:1,creado:new Date().toISOString()}}
-    else{const docs=await subir(AR,n=>b.textContent=n);b.textContent='Enviando…';r=await api('rpc/csi_inscribir',{p:{...datos,encuesta:enc,docs}})}
+    else r=await api('rpc/csi_inscribir',{p:{...datos,encuesta:enc}});
     listo=r;$('#finN').textContent=String(r.nro).padStart(3,'0');
     $('#finD').textContent=`${D.jerarquia} ${D.nombre} ${D.apellido}, L.P. ${D.lp}`;
     try{sessionStorage.removeItem('csi')}catch(e){}
-    pendientes();
     ver('fin');$('#finT').focus({preventScroll:true});
   }catch(x){
     const m=String(x.message||x);
-    $('#eGral').textContent=/ARCHIVO|DOCS/.test(m)?'No se pudieron subir los archivos. Revisá tu conexión y probá de nuevo.':/YA_INSCRIPTO/.test(m)?'Ya hay una inscripción con ese DNI. Si necesitás corregir un dato, llamá al 2948 451927.'
-      :/CERRADA/.test(m)?'La inscripción está cerrada. Consultas al 2948 451927.'
+    $('#eGral').textContent=/YA_INSCRIPTO/.test(m)?'Ya hay una preinscripción con ese DNI. Si necesitás corregir un dato, llamá al 2948 451927.'
+      :/CERRADA/.test(m)?'La preinscripción está cerrada. Consultas al 2948 451927.'
       :/\b(DNI|LP|FALTA_\w+)\b/.test(m)?'Hay un dato incompleto. Volvé a «Tus datos» y revisalos.'
       :'No se pudo enviar. Revisá tu conexión y probá de nuevo: tus respuestas siguen cargadas.';
   }
-  b.disabled=false;b.textContent='Enviar inscripción';
+  b.disabled=false;b.textContent='Enviar preinscripción';
 };
 $('#bConst').onclick=async()=>{
   const c=document.createElement('canvas');c.width=1080;c.height=1080;const x=c.getContext('2d');
@@ -339,70 +325,15 @@ $('#bConst').onclick=async()=>{
   x.strokeStyle='#7CCBFF';x.lineWidth=14;x.beginPath();x.moveTo(0,470);x.lineTo(1080,410);x.stroke();
   if(e)x.drawImage(e,480,34,120,141);if(t)x.drawImage(t,70,205,940,940*t.height/t.width);
   x.textAlign='center';const T=(s,y,f,k)=>{x.font=f;x.fillStyle=k;x.fillText(s,540,y,960)};
-  T('Constancia de inscripción online',565,'700 50px "Barlow Condensed"','#0A2458');
+  T('Constancia de preinscripción online',565,'700 50px "Barlow Condensed"','#0A2458');
   T('N.º '+String(listo.nro).padStart(3,'0'),690,'400 110px Anton','#1558B8');
   T(`${D.nombre} ${D.apellido}`,775,'700 48px "Barlow Condensed"','#0A2458');
   T(`${D.jerarquia} · DNI ${D.dni} · L.P. ${D.lp}`,832,'600 38px "Barlow Condensed"','#17294D');
   T(new Date(listo.creado).toLocaleString('es-AR',{dateStyle:'long',timeStyle:'short',timeZone:'America/Argentina/Buenos_Aires'}),886,'600 34px "Barlow Condensed"','#4C6087');
-  T(AR.nota.length&&AR.informe.length?'Documentación cargada. Queda pendiente la entrevista personal.':'Falta documentación: subila desde la página con tu DNI y este número.',972,'600 32px "Barlow Condensed"','#17294D');
+  T('La selección sigue con el análisis del legajo digital y la entrevista.',972,'600 32px "Barlow Condensed"','#17294D');
   T('Secretaría Académica DCFyCCCO · 2948 451927',1022,'600 32px "Barlow Condensed"','#4C6087');
-  c.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=`Constancia_Inscripcion_${String(listo.nro).padStart(3,'0')}.png`;a.click()});
+  c.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=`Constancia_Preinscripcion_${String(listo.nro).padStart(3,'0')}.png`;a.click()});
 };
-/* ---------- documentación ---------- */
-const DOCS=[{id:'nota',t:'Nota personal',ay:'La nota dirigida a tu Jefe directo, firmada.'},{id:'informe',t:'Informe del Jefe directo',ay:'Con el concepto de tu Jefe, firmado.'}];
-const AR={nota:[],informe:[]},AS={nota:[],informe:[]};
-function pintarDocs(caja,A,ya={}){
-  $(caja).innerHTML=DOCS.map(d=>`<div class="doc" id="d_${caja.slice(1)}_${d.id}"><h3>${d.t}</h3><p class="ay">${d.ay} PDF o foto, hasta 5 archivos.</p>${ya[d.id]?'<p class="bien">Ya la recibimos. Subí otra solo si hace falta.</p>'.replace('la recibimos. Subí otra',d.id=='nota'?'la recibimos. Subí otra':'lo recibimos. Subí otro'):''}
-   ${A[d.id].length?`<ul>${A[d.id].map((a,i)=>`<li><span>${h(a.nombre)}</span><button type="button" data-q="${d.id}:${i}" aria-label="Quitar ${h(a.nombre)}">Quitar</button></li>`).join('')}</ul>`:''}
-   ${A[d.id].length<5?`<label class="btn ${A[d.id].length?'sec':''}">${A[d.id].length?'Agregar otra hoja':'Elegir archivo o sacar foto'}<input type="file" accept="application/pdf,image/*" multiple data-d="${d.id}" aria-label="${d.t}"></label>`:''}<p class="err" role="alert"></p></div>`).join('');
-  $(caja).onclick=e=>{const q=e.target.dataset?.q;if(q){const[k,i]=q.split(':');A[k].splice(+i,1);pintarDocs(caja,A,ya)}};
-  $(caja).onchange=async e=>{const k=e.target.dataset.d;if(!k)return;const L=[...e.target.files],m=[];const l=e.target.closest('label');l.style.opacity=.5;
-    for(const f of L){if(A[k].length>=5){m.push('Hasta 5 archivos.');break}try{A[k].push(await preparar(f))}catch(x){m.push(x.message)}}
-    pintarDocs(caja,A,ya);if(m.length){const c=$(`#d_${caja.slice(1)}_${k}`);c.classList.add('mal');c.querySelector('.err').textContent=m.join(' ')}};
-}
-/* las fotos se achican y pasan a JPG para que suban rápido con datos móviles */
-async function preparar(f){
-  if(f.type=='application/pdf'||/\.pdf$/i.test(f.name)){if(f.size>10485760)throw new Error(`«${f.name}» pesa más de 10 MB.`);if(!f.size)throw new Error(`«${f.name}» está vacío.`);return{nombre:f.name,blob:new Blob([f],{type:'application/pdf'}),ext:'pdf'}}
-  if(!/^image\//.test(f.type)&&!/\.(jpe?g|png|heic|webp)$/i.test(f.name))throw new Error(`«${f.name}» no es un PDF ni una foto.`);
-  const u=URL.createObjectURL(f);
-  try{const i=await new Promise((s,n)=>{const i=new Image;i.onload=()=>s(i);i.onerror=n;i.src=u});
-    const e=Math.min(1,2200/Math.max(i.naturalWidth,i.naturalHeight)),c=document.createElement('canvas');c.width=Math.round(i.naturalWidth*e);c.height=Math.round(i.naturalHeight*e);
-    const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(i,0,0,c.width,c.height);
-    const b=await new Promise(s=>c.toBlob(s,'image/jpeg',.85));if(!b)throw 0;return{nombre:f.name.replace(/\.\w+$/,'')+'.jpg',blob:b,ext:'jpg'}
-  }catch(e){throw new Error(`No se pudo abrir «${f.name}». Probá con otra foto o un PDF.`)}finally{URL.revokeObjectURL(u)}
-}
-const uid=()=>{const b=crypto.getRandomValues(new Uint8Array(16));b[6]=b[6]&15|64;b[8]=b[8]&63|128;const s=[...b].map(x=>x.toString(16).padStart(2,'0')).join('');return[s.slice(0,8),s.slice(8,12),s.slice(12,16),s.slice(16,20),s.slice(20)].join('-')};
-async function subir(A,av){
-  const T=DOCS.flatMap(d=>A[d.id].map(a=>[d.id,a])),o={nota:[],informe:[]};let n=0;
-  for(const[k,a]of T){av(`Subiendo archivo ${++n} de ${T.length}…`);
-    if(!a.path){const p=`${uid()}/${k}-${n}.${a.ext}`;let r;try{r=await fetch(`${CFG.url}/storage/v1/object/csi-docs/${p}`,{method:'POST',headers:{apikey:CFG.key,Authorization:'Bearer '+CFG.key,'Content-Type':a.blob.type,'x-upsert':'false'},body:a.blob})}catch(e){throw new Error('ARCHIVO')}if(!r.ok)throw new Error('ARCHIVO');a.path=p}
-    o[k].push({path:a.path,nombre:a.nombre})}
-  return o;
-}
-function pendientes(){
-  const L=[],P=[];if(!AR.nota.length)P.push('la nota personal');if(!AR.informe.length)P.push('el informe de tu Jefe directo');
-  if(P.length)L.push(['Subí '+P.join(' y '),`Entrá a esta misma página, tocá «Subir documentación» y poné tu DNI y tu número de inscripción.`]);
-  L.push([P.length?'Entrevista personal':'Solo te queda la entrevista personal','Te avisamos el día y la hora al celular que dejaste.']);
-  $('#sigue').innerHTML=L.map(([a,b],i)=>`<li><span aria-hidden="true">${i+1}</span><div><h3>${a}</h3><p>${b}</p></div></li>`).join('');
-}
-pintarDocs('#docsF',AR);
-let BUS=null;
-$('#bDocs').onclick=()=>{$('#fB').hidden=false;$('#fS').hidden=$('#dOk').hidden=true;$('#dT').textContent='Subir documentación';if(!PRUEBA)history.pushState({docs:1},'');ver('docs');$('#dT').focus({preventScroll:true})};
-for(const b of['#bV1','#bV2','#bV3'])$(b).onclick=()=>PRUEBA?ver('inicio'):history.back();
-$('#fB').onsubmit=async e=>{e.preventDefault();$('#eB').textContent='';const d=$('#bD').value.replace(/\D/g,''),n=+$('#bN').value.replace(/\D/g,'');
-  if(d.length<7||!n)return $('#eB').textContent='Completá tu DNI y tu número de inscripción.';
-  const b=$('#bBus');b.disabled=true;b.textContent='Buscando…';
-  try{const r=PRUEBA?{nombre:'Nombre',nota:false,informe:false}:await api('rpc/csi_mis_docs',{p_dni:d,p_nro:n});
-    if(!r)$('#eB').textContent='No encontramos una inscripción con esos datos. Revisalos o llamá al 2948 451927.';
-    else{BUS={d,n};AS.nota=[];AS.informe=[];$('#dT').textContent='Hola, '+r.nombre;pintarDocs('#docsS',AS,r);$('#fB').hidden=true;$('#fS').hidden=false;$('#eS').textContent='';scrollTo(0,0)}
-  }catch(x){$('#eB').textContent='No se pudo buscar. Revisá tu conexión y probá de nuevo.'}
-  b.disabled=false;b.textContent='Buscar'};
-$('#fS').onsubmit=async e=>{e.preventDefault();$('#eS').textContent='';if(!AS.nota.length&&!AS.informe.length)return $('#eS').textContent='Elegí al menos un archivo.';
-  const b=$('#bSub');b.disabled=true;
-  try{if(!PRUEBA){const docs=await subir(AS,t=>b.textContent=t);await api('rpc/csi_agregar_docs',{p_dni:BUS.d,p_nro:BUS.n,p_docs:docs})}
-    $('#dT').textContent='Documentación recibida';$('#dOkT').textContent=DOCS.filter(d=>AS[d.id].length).map(d=>d.t).join(' e ').replace(/^(\S)/,c=>c)+(AS.nota.length&&AS.informe.length?' quedaron cargados.':' quedó cargad'+(AS.nota.length?'a.':'o.'))+' Te avisamos por la entrevista al celular que dejaste.';$('#fS').hidden=true;$('#dOk').hidden=false;$('#dT').focus({preventScroll:true});scrollTo(0,0)
-  }catch(x){$('#eS').textContent='No se pudieron enviar los archivos. Revisá tu conexión y probá de nuevo.'}
-  b.disabled=false;b.textContent='Enviar archivos'};
 async function api(p,body){
   const r=await fetch(`${CFG.url}/rest/v1/${p}`,{method:body?'POST':'GET',headers:{apikey:CFG.key,...(CFG.key.startsWith('ey')?{Authorization:'Bearer '+CFG.key}:{}),'Content-Type':'application/json'},body:body&&JSON.stringify(body)});
   const j=await r.json().catch(()=>null);if(!r.ok)throw new Error(j?.message||'HTTP '+r.status);return j;
@@ -415,11 +346,12 @@ const cargar=s=>new Promise(r=>{const e=document.createElement('script');e.src=s
   if(!CFG||!CFG.url){PRUEBA=true;$('#aviso').textContent='Vista de prueba: podés recorrerla y completarla, pero no guarda datos.';$('#aviso').hidden=false;return}
   CFG={url:CFG.url.replace(/\/+$/,''),key:CFG.key};
   try{
-    const [k]=await api('csi_config?select=abierta,cierre&id=eq.1');
+    const [k]=await api('csi_config?select=*&id=eq.1');
     if(k.cierre)k.cierre=k.cierre.slice(0,10);
-    const hoy=new Date().toLocaleDateString('en-CA',{timeZone:'America/Argentina/Buenos_Aires'});
-    if(!k.abierta||(k.cierre&&hoy>k.cierre)){$('#ctaT').textContent='Inscripción cerrada';$('#ctaP').textContent='Por consultas, comunicate con la Secretaría Académica al 2948 451927.';$('#estado').textContent='La inscripción está cerrada.';document.querySelectorAll('[data-ir]').forEach(b=>b.hidden=true);$('#barra').hidden=true;document.body.classList.remove('conbarra')}
-    else if(k.cierre){const t='hasta el '+new Date(k.cierre+'T12:00').toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'long'}).replace(',','')+' inclusive';$('#estado').textContent='Inscripción abierta '+t;$('#ctaP').textContent=`Tenés tiempo ${t}. Tené a mano tu DNI y tu L.P.`}
+    const hs=k.cierre&&k.cierre_hora?k.cierre_hora.slice(0,5):'',fin=k.cierre?new Date(k.cierre+(hs?`T${hs}:00-03:00`:'T23:59:59-03:00')):null;
+    if(!k.abierta||(fin&&Date.now()>=+fin)){$('#ctaT').textContent='Preinscripción cerrada';$('#ctaP').textContent='Por consultas, comunicate con la Secretaría Académica al 2948 451927.';$('#estado').textContent='La preinscripción está cerrada.';document.querySelectorAll('[data-ir]').forEach(b=>b.hidden=true);$('#barra').hidden=true;document.body.classList.remove('conbarra')}
+    else if(k.cierre){const d=new Date(k.cierre+'T12:00').toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'long'}).replace(',','');$('#estado').innerHTML=`Preinscripción abierta <b>del 28 de diciembre <span class="nw">al ${h(d)}${hs?', '+hs+' h':' inclusive'}</span></b>`;$('#ctaP').textContent=`Tenés tiempo hasta el ${d}${hs?' a las '+hs+' h':' inclusive'}. Tené a mano tu DNI y tu L.P.`}
+    else{$('#estado').textContent='Preinscripción abierta';$('#ctaP').textContent='Te lleva unos minutos. Tené a mano tu DNI y tu L.P.'}
   }catch(e){}
 })();
 if('serviceWorker' in navigator&&location.protocol=='https:'&&!window.CSI_PRUEBA)navigator.serviceWorker.register('sw.js').catch(()=>{});
