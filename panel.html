@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="app-version" content="1.5.0">
+<meta name="app-version" content="1.8.0">
 <meta name="robots" content="noindex">
 <title>Panel · Curso de Suboficiales Instructores Policiales 2027</title>
 <meta name="theme-color" content="#0A2458">
@@ -35,10 +35,40 @@ dialog{border:0;border-radius:12px;padding:0;width:min(760px,calc(100vw - 20px))
 .arch{display:grid;gap:10px;margin:10px 0 24px}.arch div{display:flex;flex-wrap:wrap;align-items:center;gap:10px;border-bottom:1.5px solid var(--linea);padding-bottom:10px}.arch b{flex:1 1 200px;font-weight:600}.arch span{color:var(--suave)}.pie{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.btn.mal{color:var(--mal);border-color:var(--mal);background:#fff}.btn.mal:hover{background:var(--mal);color:#fff}
 .gr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:30px 44px}.bar{margin-top:9px}.bar div{display:flex;justify-content:space-between;gap:10px;font-size:16px}.bar b{font-variant-numeric:tabular-nums}.bar i{display:block;height:10px;background:#DCE8F6;border-radius:3px;overflow:hidden}.bar i:before{content:"";display:block;height:100%;width:var(--w);background:var(--vivo)}
 .cfg{max-width:540px;display:grid;gap:22px}#ok{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--noche);color:#fff;padding:12px 22px;border-radius:9px;font-weight:600;z-index:9;max-width:90vw}
-#imp{display:none}
+
 @media(max-width:820px){.fil{grid-template-columns:1fr 1fr}.fil input{grid-column:1/-1}.num{grid-template-columns:repeat(3,1fr)}.num div:nth-child(4){border-left:0}.num div:nth-child(n+4){border-top:1.5px solid var(--linea)}
 .fila{grid-template-columns:44px 1fr;gap:4px 12px}.fila>*:nth-child(n+3){grid-column:2}}
-@media print{body{background:#fff;font-size:12pt}body>*{display:none!important}#imp{display:block!important}#imp h1{font:400 20pt/1.15 Anton;color:#0A2458;margin:4pt 0}#imp header{display:flex;gap:14px;align-items:center;border-bottom:3px solid #1558B8;padding-bottom:8px}#imp header img{width:58px}#imp h3{margin:14px 0 2px;font-size:15pt}#imp .rev div,#imp .resp{break-inside:avoid;padding:3px 0}@page{margin:14mm}}
+/* Ficha tipo CV: una hoja A4 por persona. --k achica o agranda la letra hasta que entra justo. */
+#imp{display:block;position:absolute;left:-9999px;top:0;width:210mm;visibility:hidden}
+.cv{--k:1;width:210mm;height:296mm;overflow:hidden;position:relative;display:grid;grid-template:auto minmax(0,1fr) auto/67mm minmax(0,1fr);background:#fff;color:#17294D;font:400 calc(var(--k)*9.6pt)/1.38 Barlow,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.cv *{overflow-wrap:break-word}
+.cv header{grid-column:1/-1;position:relative;display:flex;align-items:center;gap:7mm;min-height:47mm;padding:7mm 11mm 12mm 10mm;color:#fff;background:linear-gradient(112deg,#071A43 0 38%,#0C2D68 38% 63%,#1558B8 63%);clip-path:polygon(0 0,100% 0,100% calc(100% - 7mm),0 100%)}
+.cv header img{height:29mm;width:auto;flex:none}
+.cv header .q{flex:1;min-width:0}
+.cv .k1{font:600 11pt/1.2 "Barlow Condensed";color:#BFE3FF}
+.cv h1{font:400 25pt/1.12 Anton;margin:1.2mm 0 1.6mm;color:#fff;text-transform:uppercase;text-wrap:balance}
+.cv h1.l{font-size:20pt}
+.cv .k2{font:600 13pt/1.2 "Barlow Condensed"}
+.cv .nro{flex:none;text-align:center;background:#fff;color:#0A2458;padding:2.5mm 5mm 3mm;border-radius:2mm;font:600 9.5pt/1.2 "Barlow Condensed"}
+.cv .nro b{display:block;font:400 25pt/1.12 Anton;color:#1558B8}
+.cv aside,.cv main{font-size:calc(var(--k)*9.6pt)}
+.cv aside{background:#EAF2FC;padding:6mm 7mm 5mm 10mm;margin-top:-7mm;padding-top:11mm;min-height:0;overflow:hidden}
+.cv main{padding:4mm 11mm 4mm 8mm;min-height:0;overflow:hidden}
+.cv section+section{margin-top:calc(var(--k)*4.2mm)}
+.cv h3{font:700 calc(var(--k)*13.5pt)/1.15 "Barlow Condensed";color:#1558B8;border-bottom:.5mm solid #7CCBFF;padding-bottom:.7mm;margin-bottom:calc(var(--k)*1.7mm)}
+.cv dt{font-weight:500;font-size:.84em;line-height:1.25;color:#4C6087}
+.cv dd{font-weight:600;color:#0A2458;line-height:1.28;margin-bottom:calc(var(--k)*1.5mm)}
+.cv p{white-space:pre-line}.cv h4{font:600 1em/1.3 Barlow;color:#0A2458;margin:calc(var(--k)*1.6mm) 0 .5mm}
+.cv .ch{display:flex;flex-wrap:wrap;gap:1.3mm}
+.cv .ch span{border:.3mm solid #1558B8;color:#0A2458;border-radius:1.2mm;padding:.4mm 2mm;font-weight:500;font-size:.94em}
+.cv .ch.on span{background:#1558B8;color:#fff}
+.cv .ni{margin-bottom:calc(var(--k)*1.7mm);font-size:.94em;line-height:1.25}
+.cv .ni i{display:grid;grid-template-columns:repeat(5,1fr);gap:.8mm;margin-top:.7mm}
+.cv .ni u{height:calc(var(--k)*1.8mm);background:#C3D7F0}.cv .ni u.s{background:#1558B8}
+.cv footer{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:1mm 5mm;align-items:center;background:#0A2458;color:#fff;padding:2.8mm 11mm 3mm 10mm;font:600 10pt/1.25 "Barlow Condensed"}
+.cv footer span:last-child{margin-left:auto;color:#BFE3FF}
+@page{size:A4 portrait;margin:0}
+@media print{html,body{background:#fff;margin:0;padding:0}body>*{display:none!important}#imp{display:block!important;position:static;visibility:visible;width:auto}.cv+.cv{break-before:page}.cv{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -57,7 +87,7 @@ dialog{border:0;border-radius:12px;padding:0;width:min(760px,calc(100vw - 20px))
       <select id="fJ" aria-label="Jerarquía"><option value="">Toda jerarquía</option><option>Cabo Primero</option><option>Sargento</option><option>Sargento Primero</option></select>
       <select id="fP" aria-label="Condiciones"><option value="">Toda condición</option><option value="legajo_ok">Falta analizar legajo</option><option value="entrevista_ok">Falta entrevista</option><option value="nota_ok">Falta nota</option><option value="informe_ok">Falta informe</option><option value="ok">Todo completo</option></select>
       <select id="fE" aria-label="Estado"><option value="">Todo estado</option><option value="inscripto">Preinscripto</option><option value="seleccionado">Seleccionado</option><option value="suplente">Suplente</option><option value="no_seleccionado">No seleccionado</option></select></div>
-    <div class="acc"><p id="cta"></p><button class="btn sec" id="bAct">Actualizar</button><button class="btn" id="bCsv">Descargar para Excel</button></div>
+    <div class="acc"><p id="cta"></p><button class="btn sec" id="bAct">Actualizar</button><button class="btn sec" id="bFichas">Imprimir fichas</button><button class="btn" id="bCsv">Descargar para Excel</button></div>
     <div id="lista"></div>
   </section>
   <section id="t_resumen" hidden><div class="gr" id="gr"></div></section>
@@ -124,6 +154,20 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!$('#app'
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>document.querySelectorAll('.tabs button').forEach(x=>{x.setAttribute('aria-selected',x==b);$('#t_'+x.dataset.t).hidden=x!=b}));
 const datos=d=>`<dl class="rev">${CAMPOS.filter(([k])=>val(d,k)!=='').map(([k,t])=>`<div><dt>${t}</dt><dd>${h(val(d,k))}</dd></div>`).join('')}</dl>`;
 const resp=d=>ENCUESTA.map(q=>[q,rv(q,d.encuesta?.[q.id])]).filter(x=>x[1]).map(([q,v])=>`<div class="resp"><h4>${h(q.t)}</h4><p>${h(v)}</p></div>`).join('');
+const cv=d=>{const e=d.encuesta||{},dl=(t,P)=>`<section><h3>${t}</h3><dl>${P.filter(p=>p[1]).map(([a,b])=>`<dt>${a}</dt><dd>${h(b)}</dd>`).join('')}</dl></section>`,
+    ch=(t,v,on)=>v?.length?`<section><h3>${t}</h3><div class="ch ${on||''}">${[].concat(v).map(x=>`<span>${h(x)}</span>`).join('')}</div></section>`:'',tx=(t,v)=>v?`<section><h3>${t}</h3><p>${h(v)}</p></section>`:'';
+  return`<article class="cv"><header><img src="escudo.png" alt=""><div class="q"><div class="k1">DCFyCCCO, Curso de Suboficiales Instructores Policiales 2027</div><h1 class="${(d.nombre+d.apellido).length>27?'l':''}">${h(d.nombre)} ${h(d.apellido)}</h1><div class="k2">${h(d.jerarquia)}, L.P. ${h(d.lp)}</div></div><div class="nro">Preinscripción<b>${pad(d.nro)}</b>${new Date(d.creado).toLocaleDateString('es-AR')}</div></header>
+  <aside>${dl('Datos personales',[['DNI',d.dni],['Sexo',d.sexo],['Domicilio',[d.direccion,d.localidad].filter(Boolean).join(', ')],['Celular',d.celular],['Otro celular',d.celular2],['Correo',d.correo]])}${dl('Datos policiales',[['Jerarquía',d.jerarquia],['Escalafón',d.escalafon],['L.P.',d.lp],['Años de servicio',d.antiguedad],['Unidad',d.unidad],['Jefe directo',d.jefe]])}${e.auto?`<section><h3>Cómo se ve hoy</h3>${Object.entries(e.auto).map(([a,b])=>`<div class="ni">${h(a)}, ${+b} de 5<i>${[1,2,3,4,5].map(i=>`<u class="${i<=b?'s':''}"></u>`).join('')}</i></div>`).join('')}</section>`:''}</aside>
+  <main>${e.estudios||e.experiencia||e.cursos?`<section><h3>Formación y experiencia</h3><dl>${[['Nivel de estudios',e.estudios],['Experiencia dando instrucción',e.experiencia]].filter(p=>p[1]).map(([a,b])=>`<dt>${a}</dt><dd>${h(b)}</dd>`).join('')}</dl>${e.cursos?`<dt>Cursos y capacitaciones</dt><p>${h(e.cursos)}</p>`:''}</section>`:''}${ch('Áreas que se siente preparado para enseñar',e.fuerte,'on')}${ch('Áreas que quiere aprender o reforzar',e.reforzar)}${ch('Cualidades',e.cualidades,'on')}${tx('Por qué quiere ser Suboficial Instructor',e.motivo)}${tx('Si un aspirante se equivoca varias veces en el mismo ejercicio',e.situacion)}${tx('Qué quiere aportar a la formación',e.aporte)}${tx('Algo más que contó',e.extra)}${tx('Observaciones del DCFyCCCO',d.observaciones)}</main>
+  <footer><span>Estado: ${EST[d.estado]}</span>${[['legajo_ok','Legajo analizado'],['entrevista_ok','Entrevista'],['nota_ok','Nota'],['informe_ok','Informe']].map(([k,t])=>`<span>${d[k]?'☑':'☐'} ${t}</span>`).join('')}<span>Secretaría Académica DCFyCCCO</span></footer></article>`};
+async function imprimir(L){if(!L.length)return ok('No hay fichas para imprimir');
+  $('#imp').innerHTML=L.map(cv).join('');
+  await Promise.all(['400 20px Anton','600 12px "Barlow Condensed"','700 12px "Barlow Condensed"','400 12px Barlow','500 12px Barlow','600 12px Barlow'].map(f=>document.fonts.load(f)).concat([...$('#imp').querySelectorAll('img')].map(i=>i.decode().catch(()=>{}))));
+  for(const c of $('#imp').querySelectorAll('aside,main')){let k=c.tagName=='MAIN'?1.4:1.24;
+    do{k-=.02;c.style.setProperty('--k',k.toFixed(2))}while(k>.4&&c.scrollHeight>c.clientHeight)}
+  const t=document.title;document.title=L.length==1?`Ficha_${pad(L[0].nro)}_${nor(L[0].apellido).replace(/[^a-z0-9]+/g,'_')}`:'Fichas_preinscriptos_2027';
+  addEventListener('afterprint',()=>document.title=t,{once:true});print()}
+$('#bFichas').onclick=()=>imprimir(filtrar().slice().reverse());
 $('#lista').onclick=e=>{const b=e.target.closest('.fila');if(b)abrir(+b.dataset.n)};
 function abrir(n){
   const d=X.find(x=>x.nro==n);
@@ -133,12 +177,12 @@ function abrir(n){
   <label>Observaciones<textarea id="s_obs" maxlength="2000">${h(d.observaciones)}</textarea></label><button class="btn" id="xG">Guardar seguimiento</button></div>
   ${['nota','informe'].some(k=>d.docs?.[k]?.length)?`<h3>Documentación</h3><div class="arch">${[['nota','Nota personal'],['informe','Informe del Jefe directo']].filter(([k])=>d.docs?.[k]?.length).map(([k,t])=>{const L=d.docs?.[k]||[];return`<div><b>${t}</b>${L.length?L.map((a,i)=>`<button type="button" class="btn sec" data-a="${h(a.path)}">Ver${L.length>1?' hoja '+(i+1):''}</button>`).join(''):`<span>${d[k+'_ok']?'Recibida en papel':'No la subió'}</span>`.replace('No la subió',k=='nota'?'No la subió':'No lo subió').replace('Recibida',k=='nota'?'Recibida':'Recibido')}</div>`}).join('')}</div>`:''}
   <h3>Datos</h3>${datos(d)}<h3>Encuesta</h3>${resp(d)}
-  <div class="pie"><a class="btn sec" target="_blank" rel="noopener" href="https://wa.me/${wa(d.celular)}">WhatsApp</a><button class="btn sec" id="xP">Imprimir ficha o PDF</button><button class="btn mal" id="xB">Eliminar</button></div>`;
+  <div class="pie"><a class="btn sec" target="_blank" rel="noopener" href="https://wa.me/${wa(d.celular)}">WhatsApp</a><button class="btn sec" id="xP">Descargar o imprimir ficha</button><button class="btn mal" id="xB">Eliminar</button></div>`;
   $('#xC').onclick=()=>$('#dlg').close();
   $('#dC').querySelectorAll('[data-a]').forEach(b=>b.onclick=async()=>{const w=open('','_blank');const{data,error}=await sb.storage.from('csi-docs').createSignedUrl(b.dataset.a,600);if(error){w?.close();return alert('No se pudo abrir el archivo. Probá de nuevo.')}if(w)w.location=data.signedUrl;else location.href=data.signedUrl});
   $('#xG').onclick=async()=>{const u={legajo_ok:$('#s_legajo_ok').checked,nota_ok:$('#s_nota_ok').checked,informe_ok:$('#s_informe_ok').checked,entrevista_ok:$('#s_entrevista_ok').checked,estado:$('#s_estado').value,observaciones:$('#s_obs').value.trim()||null};
     const{data,error}=await sb.from('csi_inscriptos').update(u).eq('nro',n).select('nro');if(error||!data.length)return alert('No se pudo guardar. Probá de nuevo.');Object.assign(d,u);pintar();$('#dlg').close();ok('Seguimiento guardado')};
-  $('#xP').onclick=()=>{$('#imp').innerHTML=`<header><img src="escudo.png" alt=""><div><b>DCFyCCCO · Curso de Suboficiales Instructores Policiales 2027</b><h1>${h(d.apellido)}, ${h(d.nombre)}</h1>Preinscripción N.º ${pad(d.nro)} · ${EST[d.estado]}</div></header><h3>Datos</h3>${datos(d)}<h3>Encuesta</h3>${resp(d)}${d.observaciones?`<h3>Observaciones</h3><p>${h(d.observaciones)}</p>`:''}`;print()};
+  $('#xP').onclick=()=>imprimir([d]);
   $('#xB').onclick=async()=>{if(!confirm(`¿Eliminar la preinscripción de ${d.nombre} ${d.apellido}? No se puede recuperar.`))return;const{error}=await sb.from('csi_inscriptos').delete().eq('nro',n);if(error)return alert('No se pudo eliminar.');const F=['nota','informe'].flatMap(k=>(d.docs?.[k]||[]).map(a=>a.path));if(F.length)await sb.storage.from('csi-docs').remove(F);X=X.filter(x=>x!=d);pintar();$('#dlg').close();ok('Preinscripción eliminada')};
   $('#dlg').showModal();$('#dlg').scrollTop=0;
 }

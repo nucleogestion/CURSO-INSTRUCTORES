@@ -1,5 +1,5 @@
-/* v1.7.0 — siempre busca primero la versión nueva; sin señal usa la guardada */
-const C='csi-1.7.0';
+/* v1.8.0 — siempre busca primero la versión nueva; sin señal usa la guardada */
+const C='csi-1.8.0';
 self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('csi-')&&x!==C).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 self.addEventListener('fetch',e=>{
